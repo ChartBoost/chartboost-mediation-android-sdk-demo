@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.chartboost.mediation.sdk.demo.java"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.chartboost.mediation.sdk.demo.java"
