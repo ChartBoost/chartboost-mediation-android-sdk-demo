@@ -19,9 +19,6 @@ dependencyResolutionManagement {
         maven("https://cboost.jfrog.io/artifactory/chartboost-ads/") {
             name = "Chartboost's maven repo"
         }
-        maven("https://android-sdk.is.com/") {
-            name = "IronSource's maven repo"
-        }
         maven("https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea") {
             name = "Mintegral's maven repo"
         }

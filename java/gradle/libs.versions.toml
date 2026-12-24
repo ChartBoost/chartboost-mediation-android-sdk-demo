@@ -58,7 +58,6 @@ chartboost-mediation-adapter-digital-turbine-exchange = { group = "com.chartboos
 chartboost-mediation-adapter-google-bidding = { group = "com.chartboost", name = "chartboost-mediation-adapter-google-bidding", version.ref = "chartboostMediationAdapters" }
 chartboost-mediation-adapter-hyprmx = { group = "com.chartboost", name = "chartboost-mediation-adapter-hyprmx", version.ref = "chartboostMediationAdapters" }
 chartboost-mediation-adapter-inmobi = { group = "com.chartboost", name = "chartboost-mediation-adapter-inmobi", version.ref = "chartboostMediationAdapters" }
-chartboost-mediation-adapter-ironsource = {group = "com.chartboost", name = "chartboost-mediation-adapter-ironsource", version.ref = "chartboostMediationAdapters" }
 chartboost-mediation-adapter-meta-audience-network = { group = "com.chartboost", name = "chartboost-mediation-adapter-meta-audience-network", version.ref = "chartboostMediationAdapters" }
 chartboost-mediation-adapter-mintegral = { group = "com.chartboost", name = "chartboost-mediation-adapter-mintegral", version.ref = "chartboostMediationAdapters" }
 chartboost-mediation-adapter-mobilefuse = { group = "com.chartboost", name = "chartboost-mediation-adapter-mobilefuse", version.ref = "chartboostMediationAdapters" }

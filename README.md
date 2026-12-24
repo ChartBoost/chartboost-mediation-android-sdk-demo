@@ -217,7 +217,6 @@ As of 5.0.0, the Chartboost Mediation SDK currently supports the following 3rd-p
 * Digital Turbine Exchange
 * Google Bidding
 * inMobi
-* ironSource
 * Meta Audience Network
 * Mintegral
 * MobileFuse
@@ -236,7 +235,6 @@ To integrate, add the adapter you need by updating your app's build.gradle:
     implementation("com.chartboost:chartboost-mediation-adapter-google-bidding:5.+")
     implementation("com.chartboost:chartboost-mediation-adapter-hyprmx:5.+")
     implementation("com.chartboost:chartboost-mediation-adapter-inmobi:5.+")
-    implementation("com.chartboost:chartboost-mediation-adapter-ironsource:5.+")
     implementation("com.chartboost:chartboost-mediation-adapter-meta-audience-network:5.+")
     implementation("com.chartboost:chartboost-mediation-adapter-mintegral:5.+")
     implementation("com.chartboost:chartboost-mediation-adapter-mobilefuse:5.+")

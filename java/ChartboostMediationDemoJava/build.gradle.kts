@@ -59,7 +59,6 @@ dependencies {
     implementation(libs.chartboost.mediation.adapter.google.bidding)
     implementation(libs.chartboost.mediation.adapter.hyprmx)
     implementation(libs.chartboost.mediation.adapter.inmobi)
-    implementation(libs.chartboost.mediation.adapter.ironsource)
     implementation(libs.chartboost.mediation.adapter.meta.audience.network)
     implementation(libs.chartboost.mediation.adapter.mintegral)
     implementation(libs.chartboost.mediation.adapter.mobilefuse)
